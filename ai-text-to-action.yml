@@ -1,0 +1,8 @@
+
+# Add the secret to your GitHub repository
+
+gh secret set XRAY_JIRA_CLIENT_SECRET -b""
+
+git add .github/workflows/ai-text-to-action.yml
+git commit -m "Add AI Text To Action GitHub Actions workflow"
+git push
